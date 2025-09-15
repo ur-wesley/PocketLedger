@@ -1,0 +1,52 @@
+{
+  "name": "app-template",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "gen:client": "openapi-typescript ../storage/api-docs/api-docs.json -o ./src/api/client.ts",
+    "lint": "biome check ./src --fix",
+    "format": "biome format ./src --fix",
+    "add": "bunx shadcn-solid@latest add",
+    "deps": "bunx taze",
+    "bump": "bunx bumpp"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.4",
+    "@iconify-json/mdi": "^1.2.3",
+    "@types/node": "^24.4.0",
+    "@unocss/preset-icons": "^66.5.1",
+    "@unocss/preset-typography": "^66.5.1",
+    "@unocss/vite": "^66.5.1",
+    "bumpp": "^10.2.3",
+    "openapi-typescript": "^7.9.1",
+    "taze": "^19.6.0",
+    "typescript": "^5.9.2",
+    "unocss": "^66.5.1",
+    "vite": "^6.3.6",
+    "vite-plugin-solid": "^2.11.8"
+  },
+  "dependencies": {
+    "@kobalte/core": "^0.13.11",
+    "@solid-primitives/i18n": "^2.2.1",
+    "@solidjs/router": "^0.15.3",
+    "@tanstack/solid-query": "^5.87.4",
+    "@tanstack/solid-table": "^8.21.3",
+    "@ur-wesley/solid-helper": "^0.4.0",
+    "chart.js": "^4.5.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "solid-chartjs": "^1.3.11",
+    "solid-js": "^1.9.9",
+    "tailwind-merge": "^3.3.1",
+    "unocss-preset-animations": "^1.2.1"
+  },
+  "engines": {
+    "bun": ">=1.20.0"
+  }
+}

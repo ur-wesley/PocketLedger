@@ -1,0 +1,68 @@
+*.log
+.DS_Store
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.testing
+.env.local
+.env.*.local
+!.env.example
+
+# Laravel caches & compiled files
+/.phpactor.json
+/.phpunit.result.cache
+/.phpunit.cache
+/.php-cs-fixer.cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Storage (keep the placeholder .gitignore files & public disk)
+/storage/app/*
+!/storage/app/public
+/storage/framework/*
+/storage/logs/*
+!/storage/**/.gitignore
+/storage/*.key
+/storage/pail
+
+# Vendor
+/vendor
+
+# Node / frontend build artifacts (root level, if any)
+/node_modules
+/public/build
+/public/hot
+/public/storage
+
+# Coverage / reports
+/coverage
+
+# Lock/service auth (keep composer.lock tracked, but hide misc auth)
+/auth.json
+
+# IDE / Tooling
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# OS
+Thumbs.db
+
+# Frontend workspace (SolidJS / Vite) - duplicated patterns inside frontend/.gitignore for local use
+/frontend/node_modules
+/frontend/dist
+/frontend/.vite
+/frontend/.solid
+/frontend/coverage
+
+# Debug logs (Node ecosystem)
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+Homestead.json
+Homestead.yaml

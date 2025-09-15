@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+.solid
+coverage
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.local
+*.env.local
+!.env.example
